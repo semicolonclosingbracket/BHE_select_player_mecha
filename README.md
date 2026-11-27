@@ -5,14 +5,14 @@
   Download the file **BALDR HEART EXE SelectMecha v1.2.exe**, copy it to the directory of the game, and launch the game by the .exe file.
   
   After launching, **enter the config menu and turn off the option of "ネットワークへの接続 (connection to Internet)"**, as the modified game might crush when connection to Internet has been turned on.
-  <img src="./docimage/docimage1.png" width="400">
+  <img src="./docimage/docimage1.png" width="500">
 
   # (2) Swift the player mecha
   To swift the player mecha, enter the practice interface, click the button of "装備変更 (changing equipment)" or press F2, a menu with the appearance of enemy selection will appear, **but its function is actually select the player mecha.**
-  ![](./docimage/docimage2.png)
-  ![](./docimage/docimage3.png)
+  <img src="./docimage/docimage2.png" width="500">
+  <img src="./docimage/docimage3.png" width="500">
   To change the equipment of the player mecha, return to the main menu of Hell, click the button of "装備 (equipment)".
-  ![](./docimage/docimage4.png)
+  <img src="./docimage/docimage4.png" width="500">
 
   # (3) Playing the Hell Replay records
   Since the player mecha is always Sou in the unmodified game, when playing the Hell Replay records, the game does not record which mecha the player had been selected during the recording. Instead, the game assumes the current player mecha is still the one used during the recording (as it is always Sou in the original game). Before playing a Replay record, the player mecha must already be swifted to the one used when the replay was recording.
