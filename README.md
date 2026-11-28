@@ -27,7 +27,7 @@
   It is suggested to rename the Hell Replay record with the name of the player mecha or its pliot, like this picture:
 
   # (4) FEI
-  The FEI function still can be used for non-Sou mecha, but NEVER CLICK A BUTTON LINKED TO A "WEAPON" WITH EMPTY NAME.
+  The FEI function still can be used for non-Sou mecha, but **NEVER CLICK A BUTTON LINKED TO A WEAPON WITH EMPTY NAME.**
   
   <img src="./docimage/docimage9.png" width="500">
   
