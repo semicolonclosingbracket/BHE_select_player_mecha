@@ -15,6 +15,8 @@
 
   <img src="./docimage/docimage3.png" width="500">
 
+  [A short video of swifting the player mecha:](./docimage/2026-11-27 2017-14-45.mp4)
+  
   To change the equipment of the player mecha, return to the main menu of Hell, click the button of "装備 (equipment)".
   
   <img src="./docimage/docimage4.png" width="500">
