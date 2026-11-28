@@ -1,5 +1,6 @@
   # About the mod
   This project is a mod for the game BALDR HEART EXE, allowing to select other mecha as the player mecha.
+  [A video of gameplay with Nagi as the player mecha.](https://www.youtube.com/watch?v=NUkSHRU5k0g)
 
   # (1) How to install
   Download the file **BALDR HEART EXE SelectMecha v1.2.exe**, copy it to the directory of the game, and launch the game by the .exe file.
