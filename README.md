@@ -56,4 +56,5 @@
   **Kou only has the weapons used by the enemy AI,** when selecting the placeholder of other weapons (the placeholders are named as "**未定**", meaning "undetermined"), the game immediately crushes. **DO NOT SELECT KOU AS THE PLAYER MECHA.**
   
   <img src="./docimage/docimage14.png" width="500">
- 
+
+  A few stages, like Stage 65 (群青のノイモーント防衛戦), force the player to control Sou instead of the player mecha selected. These stage do not change the player mecha, and cannot be accessed with other mecha without modification to the stage.
